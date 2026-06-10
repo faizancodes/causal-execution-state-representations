@@ -1,0 +1,42 @@
+run_id: qwen25_coder_15b
+seed: 42
+
+dataset:
+  path: data/processed/qwen25_examples.jsonl
+  pairs_path: data/processed/qwen25_pairs.jsonl
+  families: ["straight_line", "two_variable", "branch", "unrolled_loop", "compact_loop"]
+  n_train_per_family: 96
+  n_test_per_family: 48
+  n_pairs_per_family: 48
+  prompt_style: research_plan
+
+model:
+  model_id: Qwen/Qwen2.5-Coder-1.5B-Instruct
+  device: auto
+  dtype: float16
+  local_files_only: true
+  trust_remote_code: true
+  score_leading_space_letters: true
+
+experiment:
+  max_examples: 240
+  max_pairs: 48
+  layers: every_4
+  positions:
+    - after_line_1
+    - after_line_2
+    - after_line_3
+    - after_line_4
+    - after_print
+    - answer
+  train_split: train_random
+  eval_splits: ["test_random", "test_var", "test_template", "test_format"]
+  patch_component: resid_post
+  min_ld_delta: 0.25
+
+outputs:
+  behavior_csv: results/tables/qwen25_behavior.csv
+  activations_dir: activations/qwen25_coder_15b
+  probes_csv: results/tables/qwen25_probes.csv
+  patching_csv: results/tables/qwen25_patching.csv
+  report_md: results/qwen25_report.md

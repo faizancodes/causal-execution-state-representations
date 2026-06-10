@@ -1,0 +1,42 @@
+run_id: phi4_arith_two_step
+seed: 83
+
+dataset:
+  path: data/processed/qwen3_arith_two_step_examples.jsonl
+  pairs_path: data/processed/qwen3_arith_two_step_pairs.jsonl
+  families: ["arithmetic_update_two_step"]
+  n_train_per_family: 160
+  n_test_per_family: 100
+  n_pairs_per_family: 80
+  prompt_style: strict_mc
+
+model:
+  model_id: microsoft/phi-4
+  device: cuda
+  device_map: auto
+  dtype: bfloat16
+  local_files_only: false
+  trust_remote_code: true
+  score_leading_space_letters: false
+
+experiment:
+  max_examples: 360
+  max_pairs: 60
+  layers: every_5
+  positions:
+    - after_line_1
+    - after_line_2
+    - after_line_3
+    - after_print
+    - answer
+  train_split: train_random
+  eval_splits: ["test_random", "test_var", "test_template", "test_format"]
+  patch_component: resid_post
+  min_ld_delta: 0.25
+
+outputs:
+  behavior_csv: results/tables/phi4_arith_two_step_behavior.csv
+  activations_dir: activations/phi4_arith_two_step
+  probes_csv: results/tables/phi4_arith_two_step_probes.csv
+  patching_csv: results/tables/phi4_arith_two_step_patching.csv
+  report_md: results/phi4_arith_two_step_report.md

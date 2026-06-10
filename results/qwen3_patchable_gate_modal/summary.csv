@@ -1,0 +1,3 @@
+mode,n,total_n,screen_scope,seconds,accuracy_overall,min_heldout_accuracy,pred_eq_computed_rate,pred_eq_stale_rate,pred_eq_operand_b_rate,max_predicted_letter_share,screen_pass,gate_pass,accuracy_test_format,accuracy_test_random,accuracy_test_template,accuracy_test_var,accuracy_train_random
+logit,560,560,full,158.56100563199993,0.9732142857142857,0.97,0.9732142857142857,0.0,0.0,0.2892857142857143,True,True,0.99,0.97,0.97,0.98,0.9625
+generation,560,560,full,294.66469927799994,0.9642857142857143,0.94,0.9642857142857143,0.0017857142857142857,0.0,0.29642857142857143,True,True,0.99,0.94,0.95,0.98,0.9625

@@ -1,0 +1,36 @@
+run_id: smoke
+seed: 13
+
+dataset:
+  path: data/processed/smoke_examples.jsonl
+  pairs_path: data/processed/smoke_pairs.jsonl
+  families: ["straight_line", "two_variable", "branch", "unrolled_loop", "compact_loop"]
+  n_train_per_family: 16
+  n_test_per_family: 8
+  n_pairs_per_family: 8
+  prompt_style: research_plan
+
+model:
+  model_id: Qwen/Qwen2.5-Coder-1.5B-Instruct
+  device: auto
+  dtype: float16
+  local_files_only: true
+  trust_remote_code: true
+  score_leading_space_letters: true
+
+experiment:
+  max_examples: 120
+  max_pairs: 8
+  layers: [0, 7, 14, 21, 27]
+  positions: ["after_line_1", "after_line_2", "after_print", "answer"]
+  train_split: train_random
+  eval_splits: ["test_random", "test_var", "test_template", "test_format"]
+  patch_component: resid_post
+  min_ld_delta: 0.25
+
+outputs:
+  behavior_csv: results/tables/smoke_behavior.csv
+  activations_dir: activations/smoke
+  probes_csv: results/tables/smoke_probes.csv
+  patching_csv: results/tables/smoke_patching.csv
+  report_md: results/smoke_report.md

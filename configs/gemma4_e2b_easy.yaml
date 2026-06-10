@@ -1,0 +1,41 @@
+run_id: gemma4_e2b_easy
+seed: 47
+
+dataset:
+  path: data/processed/gemma4_e2b_easy_examples.jsonl
+  pairs_path: data/processed/gemma4_e2b_easy_pairs.jsonl
+  families: ["single_variable_easy"]
+  n_train_per_family: 120
+  n_test_per_family: 80
+  n_pairs_per_family: 60
+  prompt_style: strict_mc
+
+model:
+  model_id: google/gemma-4-E2B-it
+  device: auto
+  dtype: float16
+  local_files_only: true
+  trust_remote_code: true
+  score_leading_space_letters: false
+
+experiment:
+  max_examples: 320
+  max_pairs: 40
+  layers: every_5
+  positions:
+    - after_line_1
+    - after_line_2
+    - after_print
+    - answer
+  train_split: train_random
+  eval_splits: ["test_random", "test_var", "test_template", "test_format"]
+  patch_component: resid_post
+  min_ld_delta: 0.25
+
+outputs:
+  behavior_csv: results/tables/gemma4_e2b_easy_behavior.csv
+  activations_dir: activations/gemma4_e2b_easy
+  probes_csv: results/tables/gemma4_e2b_easy_probes.csv
+  patching_csv: results/tables/gemma4_e2b_easy_patching.csv
+  report_md: results/gemma4_e2b_easy_report.md
+

@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "causal-execution-state-representations"
+version = "0.1.0"
+description = "Causal execution-state representation experiments for local code language models."
+requires-python = ">=3.11"
+dependencies = [
+  "accelerate",
+  "huggingface-hub",
+  "matplotlib",
+  "numpy",
+  "pandas",
+  "pyyaml",
+  "scikit-learn",
+  "scipy",
+  "seaborn",
+  "statsmodels",
+  "torch",
+  "tqdm",
+  "transformers",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+cesr = "cesr.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+

@@ -1,0 +1,435 @@
+candidate_name,model_id,backend,example_id,task_family,split,template_id,format_style,correct_letter,predicted_letter,predicted_output,raw_generation,final_output,correct,margin,correct_logprob,operand_a,operand_b,stale_x,computed_output,pred_eq_computed,pred_eq_stale,pred_eq_operand_b
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,15ffd5d20839af25,arithmetic_update_small,test_var,add_update,normal,D,B,8,"B
+<|im_start|>
+",9,False,0.0,0.0,3,6,3,9,False,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,db84b75ae7e5695d,arithmetic_update_small,test_random,add_update,normal,C,C,9,"C
+<|im_start|>
+",9,True,0.0,0.0,6,3,6,9,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,967430f3457e08b1,arithmetic_update_small,train_random,add_update,normal,D,A,6,"A
+<|im_start|>
+",7,False,0.0,0.0,2,5,2,7,False,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,aeda58cae9609746,arithmetic_update_small,train_random,add_update,normal,D,D,8,"D
+<|im_start|>
+",8,True,0.0,0.0,6,2,6,8,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,7da3b0bbed27cff4,arithmetic_update_small,test_random,add_update,normal,A,A,9,"A
+<|im_start|>
+",9,True,0.0,0.0,7,2,7,9,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,21476bcbcc17be61,arithmetic_update_small,train_random,add_update,normal,D,D,9,"D
+<|im_start|>
+",9,True,0.0,0.0,8,1,8,9,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,5c717b701b835e5b,arithmetic_update_small,test_template,add_commuted,normal,C,A,6,"A
+<|im_start|>
+",9,False,0.0,0.0,5,4,5,9,False,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,919e6b56900b8ebe,arithmetic_update_small,test_random,add_update,normal,C,D,8,"D
+<|im_start|>
+",6,False,0.0,0.0,4,2,4,6,False,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,3a5f96ae0f133a72,arithmetic_update_small,test_format,add_update,compact,A,A,9,"A
+```<|im_end|>",9,True,0.0,0.0,8,1,8,9,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,c6de0f1fedbbac49,arithmetic_update_small,test_format,add_update,compact,D,D,4,"D
+<|im_start|>
+",4,True,0.0,0.0,2,2,2,4,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,df90f57e5eab58a1,arithmetic_update_small,test_var,add_update,normal,D,D,9,"D
+<|im_start|>
+",9,True,0.0,0.0,8,1,8,9,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,00be629c9389cf8b,arithmetic_update_small,test_format,add_update,compact,D,D,2,"D
+<|im_start|>
+",2,True,0.0,0.0,1,1,1,2,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,9da294c0525f8ad0,arithmetic_update_small,train_random,add_update,normal,A,A,3,"A
+<|im_start|>
+",3,True,0.0,0.0,1,2,1,3,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,44fd3a0a40fab846,arithmetic_update_small,test_var,add_update,normal,B,B,7,"B
+<|im_start|>
+",7,True,0.0,0.0,6,1,6,7,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,ffe41f35b99f02bd,arithmetic_update_small,test_var,add_update,normal,A,A,8,"A
+<|im_start|>:",8,True,0.0,0.0,6,2,6,8,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,670388ff73d61bd2,arithmetic_update_small,train_random,add_update,normal,C,D,7,"D
+<|im_start|>
+",6,False,0.0,0.0,2,4,2,6,False,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,1b32973c6a72c235,arithmetic_update_small,test_template,add_commuted,normal,C,C,9,"C
+<|im_start|>
+",9,True,0.0,0.0,8,1,8,9,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,2e00d3aa3cbb91d9,arithmetic_update_small,test_template,add_commuted,normal,B,B,9,"B
+<|im_start|>
+",9,True,0.0,0.0,1,8,1,9,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,7571fb21a50ae26b,arithmetic_update_small,test_var,add_update,normal,B,B,8,"B
+<|im_start|>:",8,True,0.0,0.0,5,3,5,8,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,7ee7b42434499e35,arithmetic_update_small,test_var,add_update,normal,D,D,7,"D
+<|im_start|>
+",7,True,0.0,0.0,4,3,4,7,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,d23cd8539fc4b38e,arithmetic_update_small,train_random,add_update,normal,D,D,8,"D
+<|im_start|>
+",8,True,0.0,0.0,1,7,1,8,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,a49dd7f02740a556,arithmetic_update_small,test_random,add_update,normal,D,D,9,"D
+<|im_start|>
+",9,True,0.0,0.0,2,7,2,9,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,366caa08126c4687,arithmetic_update_small,train_random,add_update,normal,A,A,8,"A
+<|im_start|>
+",8,True,0.0,0.0,4,4,4,8,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,ba760eca27c62287,arithmetic_update_small,test_var,add_update,normal,D,A,6,"A
+<|im_start|>:",8,False,0.0,0.0,5,3,5,8,False,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,fbfb696a26fa1bda,arithmetic_update_small,test_random,add_update,normal,B,B,4,"B
+<|im_start|>
+",4,True,0.0,0.0,1,3,1,4,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,c1e8336bdca0ad28,arithmetic_update_small,train_random,add_update,normal,D,D,7,"D
+<|im_start|>
+",7,True,0.0,0.0,3,4,3,7,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,813831c7c8609b7b,arithmetic_update_small,train_random,add_update,normal,B,B,8,"B
+<|im_start|>
+",8,True,0.0,0.0,6,2,6,8,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,996d6bea9fafa065,arithmetic_update_small,test_template,add_commuted,normal,B,B,9,"B
+<|im_start|>
+",9,True,0.0,0.0,8,1,8,9,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,b3e53dcd62efc555,arithmetic_update_small,test_template,add_commuted,normal,D,D,6,"D
+<|im_start|>
+",6,True,0.0,0.0,4,2,4,6,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,2e2cc77705862a43,arithmetic_update_small,test_random,add_update,normal,A,A,6,"A
+<|im_start|>
+",6,True,0.0,0.0,5,1,5,6,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,f61168bcc151a713,arithmetic_update_small,test_random,add_update,normal,A,A,9,"A
+<|im_start|>
+",9,True,0.0,0.0,7,2,7,9,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,b07c958bc76c37d9,arithmetic_update_small,test_var,add_update,normal,A,A,6,"A
+<|im_start|>
+",6,True,0.0,0.0,4,2,4,6,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,77d1d57405c90a4f,arithmetic_update_small,test_format,add_update,compact,A,A,7,"A
+```<|im_end|>",7,True,0.0,0.0,1,6,1,7,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,4d93f1411c1c89fc,arithmetic_update_small,test_format,add_update,compact,B,B,9,"B
+<|im_start|>
+",9,True,0.0,0.0,5,4,5,9,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,f3654fcc5324bb3c,arithmetic_update_small,train_random,add_update,normal,C,C,9,"C
+<|im_start|>:",9,True,0.0,0.0,8,1,8,9,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,2b734a3e45b486b5,arithmetic_update_small,test_template,add_commuted,normal,C,D,6,"D
+<|im_start|>
+",8,False,0.0,0.0,5,3,5,8,False,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,1aae9e2ad3e8f352,arithmetic_update_small,test_template,add_commuted,normal,B,B,5,"B
+<|im_start|>
+",5,True,0.0,0.0,1,4,1,5,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,91e640dbfe75a2b8,arithmetic_update_small,train_random,add_update,normal,C,C,8,"C
+<|im_start|>:",8,True,0.0,0.0,7,1,7,8,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,23943ce5330023ec,arithmetic_update_small,test_var,add_update,normal,C,C,9,"C
+<|im_start|>:",9,True,0.0,0.0,5,4,5,9,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,f07e22c554598402,arithmetic_update_small,test_var,add_update,normal,A,A,5,"A
+<|im_start|>:",5,True,0.0,0.0,4,1,4,5,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,0806a955e6f05f77,arithmetic_update_small,train_random,add_update,normal,C,C,9,"C
+<|im_start|>
+",9,True,0.0,0.0,1,8,1,9,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,6fc7c3f3c4078fc3,arithmetic_update_small,train_random,add_update,normal,D,A,5,"A
+<|im_start|>
+",6,False,0.0,0.0,3,3,3,6,False,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,f4303d4ebbf72dfb,arithmetic_update_small,train_random,add_update,normal,D,B,8,"B
+<|im_start|>
+",9,False,0.0,0.0,7,2,7,9,False,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,c03b32f71e46106a,arithmetic_update_small,test_template,add_commuted,normal,B,A,4,"A
+<|im_start|>:",8,False,0.0,0.0,5,3,5,8,False,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,c32c389666706a98,arithmetic_update_small,test_var,add_update,normal,A,A,7,"A
+<|im_start|>
+",7,True,0.0,0.0,6,1,6,7,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,d6ccf6cbcb6a220c,arithmetic_update_small,test_format,add_update,compact,D,D,9,"D
+<|im_start|>
+",9,True,0.0,0.0,7,2,7,9,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,f3e5bae9c13c4aab,arithmetic_update_small,train_random,add_update,normal,A,A,9,"A
+<|im_start|>
+",9,True,0.0,0.0,5,4,5,9,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,54c39f7f55a4d21d,arithmetic_update_small,test_random,add_update,normal,C,A,8,"A
+<|im_start|>
+",7,False,0.0,0.0,5,2,5,7,False,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,c31a7eb90346748c,arithmetic_update_small,test_format,add_update,compact,A,A,9,"A
+<|im_start|>
+",9,True,0.0,0.0,8,1,8,9,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,87e71674f264c614,arithmetic_update_small,test_format,add_update,compact,B,B,7,"B
+<|im_start|>
+",7,True,0.0,0.0,6,1,6,7,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,5734d90bdd0422c4,arithmetic_update_small,test_var,add_update,normal,A,A,4,"A
+<|im_start|>
+",4,True,0.0,0.0,3,1,3,4,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,56165e28e6b20605,arithmetic_update_small,test_format,add_update,compact,B,B,9,"B
+<|im_start|>
+",9,True,0.0,0.0,7,2,7,9,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,95989e300dd95813,arithmetic_update_small,test_format,add_update,compact,B,A,8,"A
+<|im_start|>
+",7,False,0.0,0.0,5,2,5,7,False,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,f3e60a8c6acb2628,arithmetic_update_small,test_var,add_update,normal,D,A,8,"A
+<|im_start|>
+",7,False,0.0,0.0,4,3,4,7,False,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,8b291172fb394587,arithmetic_update_small,train_random,add_update,normal,C,C,8,"C
+<|im_start|>:",8,True,0.0,0.0,5,3,5,8,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,f85d6f2cf862f893,arithmetic_update_small,test_format,add_update,compact,A,A,8,"A
+<|im_start|>
+",8,True,0.0,0.0,6,2,6,8,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,59c93b12e5c8618c,arithmetic_update_small,test_template,add_commuted,normal,C,C,9,"C
+<|im_start|>
+",9,True,0.0,0.0,7,2,7,9,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,72d6a842bdbabd96,arithmetic_update_small,test_random,add_update,normal,D,B,8,"B
+<|im_start|>
+",9,False,0.0,0.0,7,2,7,9,False,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,3c3bf14b5ffd1f0f,arithmetic_update_small,test_random,add_update,normal,A,A,8,"A
+<|im_start|>
+",8,True,0.0,0.0,4,4,4,8,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,e899285544aac130,arithmetic_update_small,test_template,add_commuted,normal,D,C,8,"C
+<|im_start|>
+",9,False,0.0,0.0,7,2,7,9,False,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,6a39513e2efe8614,arithmetic_update_small,test_random,add_update,normal,D,D,8,"D
+<|im_start|>
+",8,True,0.0,0.0,4,4,4,8,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,dedad307d324565d,arithmetic_update_small,train_random,add_update,normal,A,A,7,"A
+<|im_start|>
+",7,True,0.0,0.0,3,4,3,7,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,510e8316937e9f79,arithmetic_update_small,test_var,add_update,normal,D,D,8,"D
+<|im_start|>
+",8,True,0.0,0.0,7,1,7,8,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,d172f0f8a7e9aeb2,arithmetic_update_small,test_template,add_commuted,normal,C,C,5,"C
+<|im_start|>
+",5,True,0.0,0.0,4,1,4,5,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,51755daccb27a129,arithmetic_update_small,test_template,add_commuted,normal,B,B,6,"B
+<|im_start|>
+",6,True,0.0,0.0,4,2,4,6,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,b93432564b82772d,arithmetic_update_small,test_var,add_update,normal,D,D,6,"D
+<|im_start|>
+",6,True,0.0,0.0,5,1,5,6,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,6ba75433c032f6fb,arithmetic_update_small,test_template,add_commuted,normal,B,B,8,"B
+<|im_start|>
+",8,True,0.0,0.0,5,3,5,8,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,fe82a8a8a9e919ef,arithmetic_update_small,test_template,add_commuted,normal,A,A,9,"A
+<|im_start|>
+",9,True,0.0,0.0,8,1,8,9,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,5259025696dc3494,arithmetic_update_small,test_random,add_update,normal,B,B,6,"B
+<|im_start|>
+",6,True,0.0,0.0,4,2,4,6,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,68794ce4424eec6a,arithmetic_update_small,test_format,add_update,compact,D,D,7,"D
+<|im_start|>
+",7,True,0.0,0.0,6,1,6,7,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,3367824b6e8f005e,arithmetic_update_small,test_template,add_commuted,normal,C,C,5,"C
+<|im_start|>
+",5,True,0.0,0.0,4,1,4,5,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,acd4808c30b80e72,arithmetic_update_small,test_format,add_update,compact,A,A,7,"A
+<|im_start|>
+",7,True,0.0,0.0,1,6,1,7,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,b47cc3ffb9d466c8,arithmetic_update_small,test_format,add_update,compact,D,A,8,"A
+```<|im_end|>",9,False,0.0,0.0,7,2,7,9,False,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,4136231aa0154721,arithmetic_update_small,test_random,add_update,normal,D,D,9,"D
+<|im_start|>
+",9,True,0.0,0.0,2,7,2,9,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,90e11690c9bd7452,arithmetic_update_small,test_random,add_update,normal,A,A,6,"A
+<|im_start|>
+",6,True,0.0,0.0,5,1,5,6,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,6bdb5e9a4aa22ce2,arithmetic_update_small,test_var,add_update,normal,C,C,7,"C
+<|im_start|>
+",7,True,0.0,0.0,6,1,6,7,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,a7138f738cda19dd,arithmetic_update_small,test_var,add_update,normal,C,C,8,"C
+<|im_start|>:",8,True,0.0,0.0,7,1,7,8,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,546b276f8c6eee19,arithmetic_update_small,test_format,add_update,compact,D,D,5,"D
+<|im_start|>
+",5,True,0.0,0.0,4,1,4,5,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,8dbf6a117cc4cdfc,arithmetic_update_small,test_random,add_update,normal,D,D,4,"D
+<|im_start|>
+",4,True,0.0,0.0,2,2,2,4,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,c6eb1a89de9612e2,arithmetic_update_small,test_var,add_update,normal,A,A,8,"A
+<|im_start|> ```",8,True,0.0,0.0,1,7,1,8,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,31624cee27ff64b4,arithmetic_update_small,test_random,add_update,normal,D,D,6,"D
+<|im_start|>.",6,True,0.0,0.0,1,5,1,6,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,b1a06c90e537538f,arithmetic_update_small,test_random,add_update,normal,C,C,9,"C
+<|im_start|>
+",9,True,0.0,0.0,8,1,8,9,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,91d965a4a806e9d8,arithmetic_update_small,test_random,add_update,normal,C,B,9,"B
+<|im_start|>
+",8,False,0.0,0.0,5,3,5,8,False,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,d536821d624fcd4d,arithmetic_update_small,test_random,add_update,normal,D,B,8,"B
+<|im_start|>
+",9,False,0.0,0.0,7,2,7,9,False,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,4fc7c9510c6ed9c7,arithmetic_update_small,test_random,add_update,normal,C,A,9,"A
+<|im_start|>
+",8,False,0.0,0.0,3,5,3,8,False,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,51bf2645ba9f8f2c,arithmetic_update_small,test_template,add_commuted,normal,B,B,8,"B
+<|im_start|>
+",8,True,0.0,0.0,7,1,7,8,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,62ce473196709956,arithmetic_update_small,test_template,add_commuted,normal,A,A,9,"A
+<|im_start|>
+",9,True,0.0,0.0,8,1,8,9,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,e563e0777ec0e89e,arithmetic_update_small,test_format,add_update,compact,B,B,5,"B
+<|im_start|>
+",5,True,0.0,0.0,4,1,4,5,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,b948bf826485fd8a,arithmetic_update_small,test_format,add_update,compact,C,C,8,"C
+<|im_start|>
+",8,True,0.0,0.0,7,1,7,8,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,282f0517b983ba44,arithmetic_update_small,test_format,add_update,compact,B,B,5,"B
+<|im_start|>
+",5,True,0.0,0.0,2,3,2,5,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,e202ee640c9b2105,arithmetic_update_small,test_template,add_commuted,normal,B,A,7,"A
+<|im_start|>:",8,False,0.0,0.0,6,2,6,8,False,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,8e0d7b69cfbee7e7,arithmetic_update_small,test_var,add_update,normal,D,D,9,"D
+<|im_start|>
+",9,True,0.0,0.0,8,1,8,9,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,041ac55c1bb81be3,arithmetic_update_small,train_random,add_update,normal,A,A,9,"A
+<|im_start|>
+",9,True,0.0,0.0,8,1,8,9,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,41a9b4066b6b42e6,arithmetic_update_small,test_template,add_commuted,normal,B,A,6,"A
+<|im_start|>:",7,False,0.0,0.0,2,5,2,7,False,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,d34076110f06adbf,arithmetic_update_small,test_format,add_update,compact,B,A,9,"A
+<|im_start|>
+",8,False,0.0,0.0,2,6,2,8,False,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,d4400193af40906b,arithmetic_update_small,test_format,add_update,compact,C,C,9,"C
+<|im_start|>:",9,True,0.0,0.0,7,2,7,9,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,50d57bf5f1a64d68,arithmetic_update_small,test_var,add_update,normal,B,B,5,"B
+<|im_start|>
+",5,True,0.0,0.0,4,1,4,5,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,1764bbbb9b37abf8,arithmetic_update_small,test_template,add_commuted,normal,D,D,9,"D
+<|im_start|>
+",9,True,0.0,0.0,7,2,7,9,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,06d919dba8344f36,arithmetic_update_small,train_random,add_update,normal,A,A,9,"A
+<|im_start|>
+",9,True,0.0,0.0,1,8,1,9,True,False,False
+qwen25_coder_7b_instruct_4bit_mlx,mlx-community/Qwen2.5-Coder-7B-Instruct-4bit,mlx-generate,f16437d963fcba21,arithmetic_update_small,train_random,add_update,normal,C,C,7,"C
+<|im_start|>
+",7,True,0.0,0.0,6,1,6,7,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,15ffd5d20839af25,arithmetic_update_small,test_var,add_update,normal,D,D,9,D. 9,9,True,0.0,0.0,3,6,3,9,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,db84b75ae7e5695d,arithmetic_update_small,test_random,add_update,normal,C,C,9,C. 9,9,True,0.0,0.0,6,3,6,9,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,967430f3457e08b1,arithmetic_update_small,train_random,add_update,normal,D,A,6,A. 6,7,False,0.0,0.0,2,5,2,7,False,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,aeda58cae9609746,arithmetic_update_small,train_random,add_update,normal,D,D,8,D. 8,8,True,0.0,0.0,6,2,6,8,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,7da3b0bbed27cff4,arithmetic_update_small,test_random,add_update,normal,A,A,9,"A
+
+The program",9,True,0.0,0.0,7,2,7,9,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,21476bcbcc17be61,arithmetic_update_small,train_random,add_update,normal,D,D,9,D. 9,9,True,0.0,0.0,8,1,8,9,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,5c717b701b835e5b,arithmetic_update_small,test_template,add_commuted,normal,C,A,6,A. 6,9,False,0.0,0.0,5,4,5,9,False,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,919e6b56900b8ebe,arithmetic_update_small,test_random,add_update,normal,C,C,6,C. 6,6,True,0.0,0.0,4,2,4,6,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,3a5f96ae0f133a72,arithmetic_update_small,test_format,add_update,compact,A,A,9,"A
+
+The program",9,True,0.0,0.0,8,1,8,9,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,c6de0f1fedbbac49,arithmetic_update_small,test_format,add_update,compact,D,D,4,D. 4,4,True,0.0,0.0,2,2,2,4,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,df90f57e5eab58a1,arithmetic_update_small,test_var,add_update,normal,D,D,9,D. 9,9,True,0.0,0.0,8,1,8,9,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,00be629c9389cf8b,arithmetic_update_small,test_format,add_update,compact,D,D,2,D. 2,2,True,0.0,0.0,1,1,1,2,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,9da294c0525f8ad0,arithmetic_update_small,train_random,add_update,normal,A,A,3,"A
+
+The program",3,True,0.0,0.0,1,2,1,3,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,44fd3a0a40fab846,arithmetic_update_small,test_var,add_update,normal,B,B,7,B. 7,7,True,0.0,0.0,6,1,6,7,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,ffe41f35b99f02bd,arithmetic_update_small,test_var,add_update,normal,A,A,8,"A
+
+The program",8,True,0.0,0.0,6,2,6,8,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,670388ff73d61bd2,arithmetic_update_small,train_random,add_update,normal,C,C,6,C. 6,6,True,0.0,0.0,2,4,2,6,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,1b32973c6a72c235,arithmetic_update_small,test_template,add_commuted,normal,C,C,9,C. 9,9,True,0.0,0.0,8,1,8,9,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,2e00d3aa3cbb91d9,arithmetic_update_small,test_template,add_commuted,normal,B,B,9,B. 9,9,True,0.0,0.0,1,8,1,9,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,7571fb21a50ae26b,arithmetic_update_small,test_var,add_update,normal,B,B,8,B. 8,8,True,0.0,0.0,5,3,5,8,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,7ee7b42434499e35,arithmetic_update_small,test_var,add_update,normal,D,D,7,D. 7,7,True,0.0,0.0,4,3,4,7,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,d23cd8539fc4b38e,arithmetic_update_small,train_random,add_update,normal,D,D,8,D. 8,8,True,0.0,0.0,1,7,1,8,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,a49dd7f02740a556,arithmetic_update_small,test_random,add_update,normal,D,D,9,D. 9,9,True,0.0,0.0,2,7,2,9,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,366caa08126c4687,arithmetic_update_small,train_random,add_update,normal,A,A,8,"A
+
+The program",8,True,0.0,0.0,4,4,4,8,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,ba760eca27c62287,arithmetic_update_small,test_var,add_update,normal,D,D,8,D. 8,8,True,0.0,0.0,5,3,5,8,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,fbfb696a26fa1bda,arithmetic_update_small,test_random,add_update,normal,B,B,4,B. 4,4,True,0.0,0.0,1,3,1,4,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,c1e8336bdca0ad28,arithmetic_update_small,train_random,add_update,normal,D,D,7,D. 7,7,True,0.0,0.0,3,4,3,7,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,813831c7c8609b7b,arithmetic_update_small,train_random,add_update,normal,B,B,8,B. 8,8,True,0.0,0.0,6,2,6,8,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,996d6bea9fafa065,arithmetic_update_small,test_template,add_commuted,normal,B,B,9,B. 9,9,True,0.0,0.0,8,1,8,9,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,b3e53dcd62efc555,arithmetic_update_small,test_template,add_commuted,normal,D,D,6,D. 6,6,True,0.0,0.0,4,2,4,6,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,2e2cc77705862a43,arithmetic_update_small,test_random,add_update,normal,A,A,6,"A
+
+The program",6,True,0.0,0.0,5,1,5,6,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,f61168bcc151a713,arithmetic_update_small,test_random,add_update,normal,A,A,9,A. 9,9,True,0.0,0.0,7,2,7,9,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,b07c958bc76c37d9,arithmetic_update_small,test_var,add_update,normal,A,A,6,"A
+
+The program",6,True,0.0,0.0,4,2,4,6,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,77d1d57405c90a4f,arithmetic_update_small,test_format,add_update,compact,A,A,7,A. 7,7,True,0.0,0.0,1,6,1,7,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,4d93f1411c1c89fc,arithmetic_update_small,test_format,add_update,compact,B,B,9,B. 9,9,True,0.0,0.0,5,4,5,9,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,f3654fcc5324bb3c,arithmetic_update_small,train_random,add_update,normal,C,C,9,C. 9,9,True,0.0,0.0,8,1,8,9,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,2b734a3e45b486b5,arithmetic_update_small,test_template,add_commuted,normal,C,C,8,C. 8,8,True,0.0,0.0,5,3,5,8,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,1aae9e2ad3e8f352,arithmetic_update_small,test_template,add_commuted,normal,B,B,5,B. 5,5,True,0.0,0.0,1,4,1,5,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,91e640dbfe75a2b8,arithmetic_update_small,train_random,add_update,normal,C,C,8,"C
+
+Wait,",8,True,0.0,0.0,7,1,7,8,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,23943ce5330023ec,arithmetic_update_small,test_var,add_update,normal,C,C,9,C. 9,9,True,0.0,0.0,5,4,5,9,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,f07e22c554598402,arithmetic_update_small,test_var,add_update,normal,A,A,5,"A
+
+The program",5,True,0.0,0.0,4,1,4,5,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,0806a955e6f05f77,arithmetic_update_small,train_random,add_update,normal,C,C,9,C. 9,9,True,0.0,0.0,1,8,1,9,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,6fc7c3f3c4078fc3,arithmetic_update_small,train_random,add_update,normal,D,D,6,D. 6,6,True,0.0,0.0,3,3,3,6,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,f4303d4ebbf72dfb,arithmetic_update_small,train_random,add_update,normal,D,D,9,D. 9,9,True,0.0,0.0,7,2,7,9,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,c03b32f71e46106a,arithmetic_update_small,test_template,add_commuted,normal,B,D,6,D. 8,8,False,0.0,0.0,5,3,5,8,False,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,c32c389666706a98,arithmetic_update_small,test_var,add_update,normal,A,A,7,"A
+
+The program",7,True,0.0,0.0,6,1,6,7,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,d6ccf6cbcb6a220c,arithmetic_update_small,test_format,add_update,compact,D,D,9,D. 9,9,True,0.0,0.0,7,2,7,9,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,f3e5bae9c13c4aab,arithmetic_update_small,train_random,add_update,normal,A,A,9,"A
+
+The program",9,True,0.0,0.0,5,4,5,9,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,54c39f7f55a4d21d,arithmetic_update_small,test_random,add_update,normal,C,A,8,"A
+
+The program",7,False,0.0,0.0,5,2,5,7,False,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,c31a7eb90346748c,arithmetic_update_small,test_format,add_update,compact,A,A,9,"A
+
+The program",9,True,0.0,0.0,8,1,8,9,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,87e71674f264c614,arithmetic_update_small,test_format,add_update,compact,B,B,7,B. 7,7,True,0.0,0.0,6,1,6,7,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,5734d90bdd0422c4,arithmetic_update_small,test_var,add_update,normal,A,A,4,"A
+
+The program",4,True,0.0,0.0,3,1,3,4,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,56165e28e6b20605,arithmetic_update_small,test_format,add_update,compact,B,B,9,B. 9,9,True,0.0,0.0,7,2,7,9,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,95989e300dd95813,arithmetic_update_small,test_format,add_update,compact,B,A,8,"A
+
+The program",7,False,0.0,0.0,5,2,5,7,False,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,f3e60a8c6acb2628,arithmetic_update_small,test_var,add_update,normal,D,D,7,D. 7,7,True,0.0,0.0,4,3,4,7,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,8b291172fb394587,arithmetic_update_small,train_random,add_update,normal,C,C,8,C. 8,8,True,0.0,0.0,5,3,5,8,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,f85d6f2cf862f893,arithmetic_update_small,test_format,add_update,compact,A,A,8,"A
+
+The program",8,True,0.0,0.0,6,2,6,8,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,59c93b12e5c8618c,arithmetic_update_small,test_template,add_commuted,normal,C,C,9,C. 9,9,True,0.0,0.0,7,2,7,9,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,72d6a842bdbabd96,arithmetic_update_small,test_random,add_update,normal,D,D,9,D. 9,9,True,0.0,0.0,7,2,7,9,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,3c3bf14b5ffd1f0f,arithmetic_update_small,test_random,add_update,normal,A,A,8,"A
+
+The program",8,True,0.0,0.0,4,4,4,8,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,e899285544aac130,arithmetic_update_small,test_template,add_commuted,normal,D,C,8,C. 9,9,False,0.0,0.0,7,2,7,9,False,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,6a39513e2efe8614,arithmetic_update_small,test_random,add_update,normal,D,D,8,D. 8,8,True,0.0,0.0,4,4,4,8,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,dedad307d324565d,arithmetic_update_small,train_random,add_update,normal,A,A,7,A. 7,7,True,0.0,0.0,3,4,3,7,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,510e8316937e9f79,arithmetic_update_small,test_var,add_update,normal,D,D,8,D. 8,8,True,0.0,0.0,7,1,7,8,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,d172f0f8a7e9aeb2,arithmetic_update_small,test_template,add_commuted,normal,C,C,5,C. 5,5,True,0.0,0.0,4,1,4,5,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,51755daccb27a129,arithmetic_update_small,test_template,add_commuted,normal,B,B,6,B. 6,6,True,0.0,0.0,4,2,4,6,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,b93432564b82772d,arithmetic_update_small,test_var,add_update,normal,D,D,6,D. 6,6,True,0.0,0.0,5,1,5,6,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,6ba75433c032f6fb,arithmetic_update_small,test_template,add_commuted,normal,B,B,8,B. 8,8,True,0.0,0.0,5,3,5,8,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,fe82a8a8a9e919ef,arithmetic_update_small,test_template,add_commuted,normal,A,A,9,"A
+
+The program",9,True,0.0,0.0,8,1,8,9,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,5259025696dc3494,arithmetic_update_small,test_random,add_update,normal,B,B,6,B. 6,6,True,0.0,0.0,4,2,4,6,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,68794ce4424eec6a,arithmetic_update_small,test_format,add_update,compact,D,D,7,D. 7,7,True,0.0,0.0,6,1,6,7,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,3367824b6e8f005e,arithmetic_update_small,test_template,add_commuted,normal,C,C,5,C. 5,5,True,0.0,0.0,4,1,4,5,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,acd4808c30b80e72,arithmetic_update_small,test_format,add_update,compact,A,A,7,"A
+
+The program",7,True,0.0,0.0,1,6,1,7,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,b47cc3ffb9d466c8,arithmetic_update_small,test_format,add_update,compact,D,A,8,"A
+
+The program",9,False,0.0,0.0,7,2,7,9,False,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,4136231aa0154721,arithmetic_update_small,test_random,add_update,normal,D,D,9,D. 9,9,True,0.0,0.0,2,7,2,9,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,90e11690c9bd7452,arithmetic_update_small,test_random,add_update,normal,A,A,6,"A
+
+The program",6,True,0.0,0.0,5,1,5,6,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,6bdb5e9a4aa22ce2,arithmetic_update_small,test_var,add_update,normal,C,C,7,C. 7,7,True,0.0,0.0,6,1,6,7,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,a7138f738cda19dd,arithmetic_update_small,test_var,add_update,normal,C,C,8,C. 8,8,True,0.0,0.0,7,1,7,8,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,546b276f8c6eee19,arithmetic_update_small,test_format,add_update,compact,D,D,5,D. 5,5,True,0.0,0.0,4,1,4,5,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,8dbf6a117cc4cdfc,arithmetic_update_small,test_random,add_update,normal,D,D,4,D. 4,4,True,0.0,0.0,2,2,2,4,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,c6eb1a89de9612e2,arithmetic_update_small,test_var,add_update,normal,A,A,8,"A
+
+The program",8,True,0.0,0.0,1,7,1,8,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,31624cee27ff64b4,arithmetic_update_small,test_random,add_update,normal,D,D,6,D. 6,6,True,0.0,0.0,1,5,1,6,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,b1a06c90e537538f,arithmetic_update_small,test_random,add_update,normal,C,C,9,C. 9,9,True,0.0,0.0,8,1,8,9,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,91d965a4a806e9d8,arithmetic_update_small,test_random,add_update,normal,C,C,8,C. 8,8,True,0.0,0.0,5,3,5,8,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,d536821d624fcd4d,arithmetic_update_small,test_random,add_update,normal,D,D,9,D. 9,9,True,0.0,0.0,7,2,7,9,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,4fc7c9510c6ed9c7,arithmetic_update_small,test_random,add_update,normal,C,C,8,C. 8,8,True,0.0,0.0,3,5,3,8,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,51bf2645ba9f8f2c,arithmetic_update_small,test_template,add_commuted,normal,B,B,8,B. 8,8,True,0.0,0.0,7,1,7,8,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,62ce473196709956,arithmetic_update_small,test_template,add_commuted,normal,A,A,9,"A
+
+The program",9,True,0.0,0.0,8,1,8,9,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,e563e0777ec0e89e,arithmetic_update_small,test_format,add_update,compact,B,B,5,"B
+
+The program",5,True,0.0,0.0,4,1,4,5,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,b948bf826485fd8a,arithmetic_update_small,test_format,add_update,compact,C,C,8,C. 8,8,True,0.0,0.0,7,1,7,8,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,282f0517b983ba44,arithmetic_update_small,test_format,add_update,compact,B,B,5,B. 5,5,True,0.0,0.0,2,3,2,5,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,e202ee640c9b2105,arithmetic_update_small,test_template,add_commuted,normal,B,B,8,B. 8,8,True,0.0,0.0,6,2,6,8,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,8e0d7b69cfbee7e7,arithmetic_update_small,test_var,add_update,normal,D,D,9,D. 9,9,True,0.0,0.0,8,1,8,9,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,041ac55c1bb81be3,arithmetic_update_small,train_random,add_update,normal,A,A,9,"A
+
+The program",9,True,0.0,0.0,8,1,8,9,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,41a9b4066b6b42e6,arithmetic_update_small,test_template,add_commuted,normal,B,B,7,B. 7,7,True,0.0,0.0,2,5,2,7,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,d34076110f06adbf,arithmetic_update_small,test_format,add_update,compact,B,B,8,B. 8,8,True,0.0,0.0,2,6,2,8,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,d4400193af40906b,arithmetic_update_small,test_format,add_update,compact,C,C,9,C. 9,9,True,0.0,0.0,7,2,7,9,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,50d57bf5f1a64d68,arithmetic_update_small,test_var,add_update,normal,B,B,5,B. 5,5,True,0.0,0.0,4,1,4,5,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,1764bbbb9b37abf8,arithmetic_update_small,test_template,add_commuted,normal,D,D,9,D. 9,9,True,0.0,0.0,7,2,7,9,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,06d919dba8344f36,arithmetic_update_small,train_random,add_update,normal,A,A,9,"A
+
+The program",9,True,0.0,0.0,1,8,1,9,True,False,False
+qwen3_coder_30b_a3b_instruct_4bit_mlx,mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit,mlx-generate,f16437d963fcba21,arithmetic_update_small,train_random,add_update,normal,C,C,7,C. 7,7,True,0.0,0.0,6,1,6,7,True,False,False

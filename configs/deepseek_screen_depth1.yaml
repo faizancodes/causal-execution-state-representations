@@ -1,0 +1,37 @@
+run_id: deepseek_screen_depth1
+seed: 101
+
+dataset:
+  path: data/processed/gemma4_e2b_arithmetic_update_examples.jsonl
+  pairs_path: data/processed/gemma4_e2b_arithmetic_update_pairs.jsonl
+  families: ["arithmetic_update_small"]
+  n_train_per_family: 160
+  n_test_per_family: 100
+  n_pairs_per_family: 80
+  prompt_style: strict_mc
+
+model:
+  model_id: deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct
+  device: cuda
+  device_map: auto
+  dtype: bfloat16
+  local_files_only: false
+  trust_remote_code: false
+  score_leading_space_letters: false
+
+screening:
+  max_examples: 560
+  gate:
+    overall_min_accuracy: 0.75
+    heldout_min_accuracy: 0.70
+    shortcut_margin: 0.50
+    max_predicted_letter_share: 0.55
+  candidates:
+    - name: deepseek_coder_v2_lite_16b_bf16_native
+      model_id: deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct
+      trust_remote_code: false
+
+outputs:
+  screen_rows_csv: results/tables/deepseek_screen_depth1_rows.csv
+  screen_summary_csv: results/tables/deepseek_screen_depth1_summary.csv
+  screen_report_md: results/deepseek_screen_depth1_report.md

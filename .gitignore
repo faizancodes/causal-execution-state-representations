@@ -1,0 +1,23 @@
+# python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+
+# large experiment artifacts (regenerable; persisted on the Modal volume)
+activations/
+*.npy
+data/raw/
+results/logs/
+
+# generated job payloads
+jobs/*.env
+
+# video build artifacts
+execution-state-video/node_modules/
+execution-state-video/out/
+
+# os / editor
+.DS_Store
+.claude/

@@ -1,0 +1,454 @@
+{
+    "$schema": "Design System Guidelines",
+    "$version": "1.0",
+    "$description": "A dark-mode-first, minimal, high-contrast design system built for technical/developer-facing products. The aesthetic is clean, editorial, and confident — inspired by terminal interfaces and modern SaaS dashboards. Every element earns its place; nothing is decorative without purpose.",
+  
+    "designPhilosophy": {
+      "summary": "Ultra-dark, low-chrome, high-signal UI. The design communicates technical credibility through restraint — generous whitespace, a strict grayscale palette punctuated by a single vibrant accent color, and typography that favors lightness and precision over boldness.",
+      "principles": [
+        "Dark-first: The entire UI lives on near-black backgrounds. Light mode is not considered.",
+        "Single accent color: One vibrant brand color (turquoise/teal) is used sparingly for CTAs, active states, and highlights. It should feel like a signal light in a dark room.",
+        "Typographic hierarchy through weight, not size: Headings use font-light (300) while labels and CTAs use font-bold/semibold. Larger text is quieter; smaller text is louder.",
+        "Minimal borders, maximum contrast: Borders are subtle dark grays that define space without drawing attention. Components are distinguished by background shade differences rather than heavy outlines.",
+        "Micro-interactions matter: Every hover state, every transition, every staggered animation communicates responsiveness and polish. Nothing is instant; nothing is slow.",
+        "Flat with depth cues: No drop shadows on cards. Depth is communicated through background shade layering (darker = further back, lighter = closer). Subtle glows are reserved for premium/featured elements.",
+        "Uppercase is a design tool: Small labels, badges, and CTAs use uppercase with wide letter-spacing to create visual anchors that contrast with the light, flowing headings."
+      ]
+    },
+  
+    "colorSystem": {
+      "philosophy": "A grayscale foundation with exactly one accent color. The palette moves from near-black (#0a0a0a) through a carefully graduated series of grays. The accent color should be a bright, saturated cool tone (teal/turquoise) that pops against the dark background.",
+  
+      "background": {
+        "base": "#0a0a0a",
+        "description": "The root background. Applied to html and body. Nearly black with a hint of warmth."
+      },
+      "surfaces": {
+        "level0": "#0a0a0a",
+        "level1": "#0f0f0f",
+        "level2": "#111111",
+        "level3": "#141414",
+        "description": "Cards and containers use level1-level2. Nested elements within cards use level3. Each step is a subtle lift from the background."
+      },
+      "borders": {
+        "subtle": "#1a1a1a",
+        "default": "#222222",
+        "medium": "#2a2a2a",
+        "strong": "#333333",
+        "hover": "#3a3a3a",
+        "active": "#444444",
+        "description": "Borders graduate from nearly invisible (#1a1a1a) to moderately visible (#444444). Default card borders use #222222. Hover states brighten by 1-2 steps."
+      },
+      "text": {
+        "primary": "#ffffff",
+        "secondary": "#a1a1a1",
+        "tertiary": "#888888",
+        "muted": "#666666",
+        "disabled": "#555555",
+        "description": "Primary text is pure white. Body copy and descriptions use #a1a1a1. Labels and metadata use #666666. The jump from #a1a1a1 to #666666 creates clear hierarchy without needing size changes."
+      },
+      "accent": {
+        "primary": "#00e4b4",
+        "primaryHover": "#00c9a0",
+        "description": "The single brand accent color. Used for: primary CTA buttons, active/highlighted elements, progress indicators, links, and interactive feedback. When used on dark backgrounds, it should feel electric and alive."
+      },
+      "semantic": {
+        "success": "#22c55e",
+        "warning": "#f59e0b",
+        "error": "#ef4444",
+        "info": "#3D56F0",
+        "description": "Used exclusively for difficulty badges, status indicators, and validation states. Applied at 30% opacity for borders (e.g., border border-[#ef4444]/30) with full opacity on text."
+      }
+    },
+  
+    "typography": {
+      "philosophy": "Two fonts from the same family — a sans-serif for UI and a monospace for code/data. The system inverts the typical weight hierarchy: large headings are light (300) creating an elegant, editorial feel, while small actionable text is bold (700) creating urgency and clarity at small sizes.",
+  
+      "fontFamilies": {
+        "primary": "Geist Sans (variable: --font-geist-sans)",
+        "mono": "Geist Mono (variable: --font-geist-mono)",
+        "rendering": "antialiased on body for crisp rendering on dark backgrounds"
+      },
+  
+      "scale": {
+        "hero": {
+          "mobile": "34px",
+          "desktop": "48px",
+          "weight": 300,
+          "tracking": "-0.02em",
+          "lineHeight": "1.1-1.15",
+          "usage": "Main landing page headline. Use two-tone color: first line white, second line #a1a1a1."
+        },
+        "dashboardHeading": {
+          "mobile": "28px",
+          "desktop": "36px",
+          "weight": 300,
+          "tracking": "-0.02em",
+          "lineHeight": "1.1",
+          "usage": "Personalized welcome messages and dashboard-level headings."
+        },
+        "sectionTitle": {
+          "mobile": "20px",
+          "desktop": "26px",
+          "weight": 300,
+          "tracking": "-0.02em",
+          "lineHeight": "tight",
+          "usage": "Section headings within a page. Slightly smaller when user is authenticated."
+        },
+        "cardTitle": {
+          "size": "20px",
+          "weight": 500,
+          "tracking": "tight",
+          "color": "#ffffff",
+          "usage": "Card headings and project titles."
+        },
+        "body": {
+          "size": "14px (text-sm)",
+          "weight": 400,
+          "lineHeight": "relaxed",
+          "color": "#a1a1a1",
+          "usage": "Primary body copy, descriptions, and paragraphs."
+        },
+        "bodySmall": {
+          "size": "13px",
+          "weight": 400,
+          "lineHeight": "relaxed",
+          "color": "#a1a1a1",
+          "usage": "Hero sub-descriptions, secondary body text."
+        },
+        "caption": {
+          "size": "12px",
+          "weight": 400,
+          "lineHeight": "relaxed",
+          "color": "#666666",
+          "usage": "Section sub-descriptions, card secondary text, helper text."
+        },
+        "label": {
+          "size": "11px",
+          "weight": 500,
+          "transform": "uppercase",
+          "tracking": "0.05em",
+          "color": "#666666",
+          "usage": "Footer column headers, navigation labels, category labels."
+        },
+        "badge": {
+          "size": "10px",
+          "weight": 500,
+          "transform": "uppercase",
+          "tracking": "0.05em",
+          "usage": "Tech stack badges, difficulty indicators, status pills."
+        },
+        "micro": {
+          "size": "9px",
+          "weight": 500,
+          "transform": "uppercase",
+          "tracking": "0.05em",
+          "color": "#888888",
+          "usage": "Score sublabels, metadata tags, smallest annotations."
+        }
+      }
+    },
+  
+    "spacing": {
+      "philosophy": "Generous spacing that lets dark backgrounds breathe. Sections are separated by large vertical margins. Cards use consistent internal padding. The system uses a 4px base unit.",
+  
+      "containerMaxWidth": "max-w-7xl (80rem / 1280px)",
+      "containerPadding": "px-4 sm:px-6 lg:px-8 (16px → 24px → 32px)",
+  
+      "sectionVertical": {
+        "tight": "py-6 (24px)",
+        "default": "py-8 to py-10 (32px-40px)",
+        "loose": "py-16 (64px)",
+        "extraLoose": "py-24 (96px)"
+      },
+      "sectionSpacing": "space-y-16 between major sections (64px)",
+  
+      "cardPadding": "p-6 (24px) — consistent across all card types",
+      "cardGap": "gap-6 (24px) in grids",
+  
+      "componentGaps": {
+        "tight": "gap-2 (8px) — badge groups, inline elements",
+        "default": "gap-3 to gap-4 (12px-16px) — icon + text pairings",
+        "comfortable": "gap-5 to gap-6 (20px-24px) — section header icon + content",
+        "loose": "gap-8 to gap-12 (32px-48px) — major layout sections"
+      },
+  
+      "internalSpacing": {
+        "headerToContent": "mb-6 to mb-8",
+        "titleToDescription": "mb-2",
+        "contentToFooter": "mt-6",
+        "listItems": "space-y-3"
+      }
+    },
+  
+    "borderRadius": {
+      "none": "0px — used on project cards for a sharp, technical aesthetic",
+      "small": "4px — buttons, badges, social icon containers, input fields",
+      "medium": "6px — secondary containers",
+      "large": "8px (rounded-lg) — primary cards, career capital card, modals",
+      "full": "9999px — avatar circles, dot indicators",
+      "philosophy": "Default to sharp edges (rounded-none or 4px). Reserve rounded-lg for featured/premium cards. The contrast between sharp project cards and rounded feature cards creates visual hierarchy."
+    },
+  
+    "shadows": {
+      "philosophy": "Almost no box-shadows. The dark theme relies on background shade layering rather than elevation shadows. Glows are reserved for special elements.",
+      "none": "Default for all cards — no shadow",
+      "accentGlow": "0 0 30px rgba(0,228,180,0.08), 0 0 60px rgba(0,228,180,0.04) — reserved for featured/premium cards like career capital scores",
+      "brandShadow": "Multi-layer purple glow for special promotional elements"
+    },
+  
+    "components": {
+      "button": {
+        "primary": {
+          "background": "#00e4b4 (accent)",
+          "backgroundHover": "#00c9a0",
+          "textColor": "#0a0a0a (base background color — dark text on bright button)",
+          "fontSize": "13px",
+          "fontWeight": 700,
+          "textTransform": "uppercase",
+          "letterSpacing": "0.02em",
+          "borderRadius": "4px",
+          "height": "40px (h-10)",
+          "minWidth": "192px (w-48)",
+          "border": "none",
+          "transition": "colors 200ms"
+        },
+        "socialIcon": {
+          "size": "40px x 40px",
+          "background": "transparent",
+          "border": "1px solid #333333",
+          "borderHover": "#444444",
+          "borderRadius": "4px",
+          "iconSize": "16px",
+          "iconColor": "#666666",
+          "iconColorHover": "#ffffff",
+          "transition": "colors 200ms"
+        }
+      },
+  
+      "card": {
+        "standard": {
+          "background": "#111111",
+          "border": "1px solid #222222",
+          "borderHover": "#333333",
+          "borderRadius": "0px (sharp edges for project cards)",
+          "padding": "24px (p-6)",
+          "transition": "colors 200ms",
+          "description": "The workhorse card. Sharp corners, subtle border, dark surface. On hover, border brightens one step."
+        },
+        "featured": {
+          "background": "#111111",
+          "border": "1px solid #2a2a2a",
+          "borderHover": "#3a3a3a",
+          "borderRadius": "8px (rounded-lg)",
+          "padding": "20px horizontal, 16px vertical (px-5 py-4)",
+          "shadow": "accent glow on special cards",
+          "transition": "all 200ms",
+          "description": "Used for career capital, score displays, and premium features. Rounded corners and optional glow distinguish from standard cards."
+        }
+      },
+  
+      "badge": {
+        "structure": "inline-flex items-center",
+        "borderRadius": "4px",
+        "padding": "px-2 py-1 (8px horizontal, 4px vertical)",
+        "fontSize": "10px",
+        "fontWeight": 500,
+        "textTransform": "uppercase",
+        "letterSpacing": "0.05em",
+        "background": "#1a1a1a",
+        "border": "1px solid (color varies by type)",
+        "variants": {
+          "neutral": { "text": "#a1a1a1", "border": "#333333" },
+          "success": { "text": "#22c55e", "border": "rgba(34,197,94,0.3)" },
+          "warning": { "text": "#f59e0b", "border": "rgba(245,158,11,0.3)" },
+          "danger": { "text": "#ef4444", "border": "rgba(239,68,68,0.3)" },
+          "locked": { "text": "#555555", "border": "#333333" }
+        }
+      },
+  
+      "sectionHeader": {
+        "layout": "flex items-start gap-5",
+        "iconContainer": {
+          "size": "56px x 56px (h-14 w-14) for guest, 40px x 40px (h-10 w-10) for signed-in",
+          "background": "#0f0f0f",
+          "border": "1px solid #222222",
+          "borderRadius": "0px (square)",
+          "description": "Contains abstract SVG visuals or icons. Square shape creates a technical, grid-like feel."
+        },
+        "title": "font-light, tracking-[-0.02em], white, leading-tight",
+        "description": "text-[#666666], leading-relaxed, max-w-xl",
+        "spacing": "mb-6 to mb-8 below header before grid content"
+      },
+  
+      "projectCard": {
+        "layout": "Vertical stack: header → title → description → tech stack → CTA",
+        "header": "flex justify-between items-center, mb-6. Left side: icon + difficulty badge. Right side: platform icon.",
+        "title": "20px, font-medium, tracking-tight, white, mb-2",
+        "description": "14px (text-sm), leading-relaxed, #a1a1a1",
+        "techStack": "mt-6, flex flex-wrap gap-2. Each tag: badge component with code icon (12px icon, 10px uppercase text)",
+        "cta": "mt-6, flex items-center, text-sm font-medium, #666666 → white on group hover. Arrow icon translates right 4px on hover.",
+        "hoverBehavior": "Border brightens, description text brightens to white, CTA text brightens to white, platform icon brightens to white. All transitions 200ms."
+      },
+  
+      "footer": {
+        "layout": "grid lg:grid-cols-5, gap-12",
+        "topBorder": "1px solid #222222",
+        "padding": "py-16 px-6, mt-24 from last section",
+        "columnHeaders": "11px uppercase, font-medium, #666666, tracking-[0.05em], mb-4",
+        "links": "14px, #a1a1a1, hover:white, transition 200ms, space-y-3 between items",
+        "separator": "1px solid #222222, mb-8 before bottom row",
+        "copyright": "14px, #666666"
+      },
+  
+      "progressRing": {
+        "description": "SVG circular progress indicator for scores",
+        "size": "80px x 80px",
+        "strokeWidth": 5,
+        "trackColor": "#1a1a1a",
+        "fillColor": "#00e4b4 at 60% opacity",
+        "centerScore": "22px font-light white",
+        "subLabel": "8px uppercase #555555"
+      },
+  
+      "ctaLink": {
+        "text": "accent color (#00e4b4), 11px, uppercase, tracking-wider, font-medium",
+        "icon": "ArrowRight, 12px, marginLeft 6px",
+        "hoverBehavior": "Arrow translates right 4px, transition-transform"
+      }
+    },
+  
+    "layout": {
+      "philosophy": "Content-width constrained grids with responsive breakpoints. Mobile-first with single columns expanding to 2-3 column grids on desktop.",
+  
+      "pageStructure": [
+        "Hero section (full-width background, constrained content)",
+        "Projects section (constrained content, sectioned grids)",
+        "Footer (constrained content, multi-column grid)"
+      ],
+  
+      "grids": {
+        "projectCards": "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6",
+        "dashboardCards": "grid md:grid-cols-2 gap-4 (ranked), grid md:grid-cols-5 gap-4 (unranked)",
+        "footerColumns": "grid lg:grid-cols-5 gap-12",
+        "heroSplit": "grid lg:grid-cols-2 gap-12 items-center"
+      },
+  
+      "breakpoints": {
+        "mobile": "< 768px — single column, smaller text, centered content",
+        "tablet": "768px (md:) — 2 column grids, larger headings",
+        "desktop": "1024px (lg:) — 3 column grids, full layout, side-by-side hero"
+      },
+  
+      "responsivePatterns": [
+        "Text scales up at md: breakpoint (e.g., text-[34px] md:text-[48px])",
+        "Grids expand columns at md: and lg: breakpoints",
+        "Padding increases at sm: and lg: breakpoints",
+        "Content alignment shifts from center (mobile) to left (desktop) for hero",
+        "Component sizes reduce for signed-in/compact states"
+      ]
+    },
+  
+    "animation": {
+      "philosophy": "Subtle, purposeful motion that communicates state changes and creates rhythm during page load. Animations use staggered reveals to guide the eye through content hierarchy. Never flashy — always understated.",
+  
+      "entranceAnimations": {
+        "fadeInUp": {
+          "initial": { "opacity": 0, "y": 20 },
+          "animate": { "opacity": 1, "y": 0 },
+          "duration": "300ms",
+          "usage": "Individual cards and list items entering view"
+        },
+        "headerReveal": {
+          "initial": { "opacity": 0, "y": 30 },
+          "animate": { "opacity": 1, "y": 0 },
+          "duration": "500ms",
+          "usage": "Section headers and major content blocks"
+        },
+        "staggerContainer": {
+          "staggerChildren": "100ms",
+          "usage": "Parent wrapper for card grids — each child animates 100ms after the previous"
+        }
+      },
+  
+      "transitions": {
+        "fast": "200ms — hover states, color changes, border brightening",
+        "medium": "300ms — content reveals, layout shifts",
+        "slow": "500ms — section-level entrance animations",
+        "easing": "ease-out for entrances, ease-in-out for continuous animations"
+      },
+  
+      "ambientAnimations": {
+        "float": "6s ease-in-out infinite — gentle vertical bobbing (-8px to -10px travel)",
+        "drift": "8s ease-in-out infinite — subtle X/Y wandering for decorative elements",
+        "shimmer": "3s linear infinite — background shimmer sweep effect",
+        "spinSlow": "25s linear infinite — very slow rotation for decorative elements"
+      },
+  
+      "hoverMicroInteractions": [
+        "Border color brightens by 1-2 shade steps",
+        "Muted text (#a1a1a1, #666666) transitions to white",
+        "Arrow icons translate-x by 4px (1 unit)",
+        "Icons transition from muted (#666666) to white or accent",
+        "All hover transitions use 200ms duration"
+      ],
+  
+      "svgAnimations": {
+        "pathDraw": "pathLength 0→1 with staggered delays for wireframe/diagram illustrations",
+        "scaleIn": "scale 0→1 for dots, nodes, and chart elements",
+        "barGrow": "height 0→target% for bar chart visualizations",
+        "staggerDelay": "60ms between sequential SVG elements"
+      }
+    },
+  
+    "iconography": {
+      "library": "Lucide React (primary), Tabler Icons (secondary)",
+      "sizes": {
+        "small": "12px (w-3 h-3) — inline with badge text, CTAs",
+        "default": "16px (w-4 h-4) — standard UI icons, card headers",
+        "medium": "20px (w-5 h-5) — platform icons (GitHub), standalone icons"
+      },
+      "colors": {
+        "muted": "#666666 or #555555",
+        "default": "#444444",
+        "active": "#ffffff or accent (#00e4b4)",
+        "hoverPattern": "Muted → white on group hover"
+      },
+      "style": "Outline/stroke style only. No filled icons. Consistent 1.5px stroke weight."
+    },
+  
+    "decorativeElements": {
+      "separators": "h-px bg-gradient-to-r from-transparent via-[#1a1a1a] to-transparent — gradient fade lines",
+      "connectors": "w-px vertical lines with gradient from #222222 to transparent",
+      "dots": "w-1 h-1 rounded-full bg-[#333333] — subtle anchor points",
+      "cornerAccents": "4px x 4px, border-t border-l border-[#1a1a1a] at 40% opacity — architectural detail at content corners",
+      "philosophy": "Geometric, minimal decorations that evoke blueprints and technical drawings. Never ornamental — always structural."
+    },
+  
+    "accessibility": {
+      "focusRing": "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2",
+      "focusRingColor": "#3D56F0 (blue, for sufficient contrast on dark backgrounds)",
+      "focusRingOffset": "ring-offset-[#0a0a0a] (matches base background)",
+      "screenReaderText": "<span class='sr-only'> for icon-only interactive elements",
+      "colorContrast": "All text colors meet WCAG AA contrast ratios against their respective backgrounds"
+    },
+  
+    "aiImplementationNotes": {
+      "summary": "When recreating this design system for a different web app, follow these key rules:",
+      "rules": [
+        "Start with bg-[#0a0a0a] on html/body. Everything builds from this near-black base.",
+        "Use only ONE accent color. Replace #00e4b4 with your brand color but maintain the same usage pattern: CTAs, progress indicators, active states, and links.",
+        "Make headings LIGHTER (font-weight 300) as they get LARGER. Make labels/CTAs BOLDER (font-weight 600-700) as they get SMALLER.",
+        "Card backgrounds should be #111111 with #222222 borders. Hover brightens borders to #333333. No shadows.",
+        "Use uppercase + tracking-[0.05em] for any text smaller than 12px that serves as a label or category marker.",
+        "All interactive hover states should transition in 200ms. All entrance animations should use staggerChildren with 100ms delay.",
+        "Text hierarchy: white (#fff) → gray (#a1a1a1) → muted (#666666) → disabled (#555555). These four levels handle 95% of text needs.",
+        "Prefer sharp corners (border-radius: 0 or 4px) for content cards. Reserve rounded-lg (8px) for featured/premium elements.",
+        "Section structure: square icon container (bg-#0f0f0f, border-#222222) + title + description, followed by a responsive card grid.",
+        "Footer and navigation links: 14px, #a1a1a1, hover:white. Column headers: 11px, uppercase, #666666, tracking-[0.05em].",
+        "Use Geist or Inter as the font family. The design depends on a geometric sans-serif with good weight distribution.",
+        "Badges: 10px uppercase, tracking-[0.05em], bg-#1a1a1a, color-coded borders at 30% opacity for semantic variants."
+      ]
+    }
+  }
+  

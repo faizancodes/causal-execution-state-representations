@@ -1,0 +1,9 @@
+task_family,split,n,accuracy,accuracy_ci_low,accuracy_ci_high,mean_margin,mean_correct_logprob
+branch,test_var,1,0.0,0.0,0.0,-0.40625,-1.5157408714294434
+branch,train_random,1,0.0,0.0,0.0,-0.25,-1.3581377267837524
+compact_loop,test_random,2,0.5,0.0,1.0,-0.21875,-1.4786544442176819
+two_variable,test_format,1,0.0,0.0,0.0,-0.9453125,-1.637040138244629
+two_variable,test_template,2,0.5,0.0,1.0,-0.17578125,-1.3491566181182861
+two_variable,train_random,2,0.5,0.0,1.0,0.02734375,-1.2769275903701782
+unrolled_loop,test_template,2,0.0,0.0,0.0,-0.90234375,-2.0829124450683594
+unrolled_loop,train_random,1,1.0,1.0,1.0,0.3984375,-1.0367419719696045

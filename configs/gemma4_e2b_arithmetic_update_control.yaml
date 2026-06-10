@@ -1,0 +1,41 @@
+run_id: gemma4_e2b_arithmetic_update_control
+seed: 83
+
+dataset:
+  path: data/processed/gemma4_e2b_arithmetic_update_examples.jsonl
+  pairs_path: data/processed/gemma4_e2b_arithmetic_update_pairs.jsonl
+  families: ["arithmetic_update_small"]
+  n_train_per_family: 160
+  n_test_per_family: 100
+  n_pairs_per_family: 80
+  prompt_style: strict_mc
+
+model:
+  model_id: google/gemma-4-E2B-it
+  device: auto
+  dtype: float16
+  local_files_only: true
+  trust_remote_code: true
+  score_leading_space_letters: false
+
+experiment:
+  max_examples: 360
+  max_pairs: 30
+  layers: [0, 5, 10, 25, 30, 34]
+  positions:
+    - after_instruction
+    - after_line_1
+    - after_line_2
+    - after_print
+    - answer
+  train_split: train_random
+  eval_splits: ["test_random", "test_var", "test_template", "test_format"]
+  patch_component: resid_post
+  min_ld_delta: 0.25
+
+outputs:
+  behavior_csv: results/tables/gemma4_e2b_arithmetic_update_behavior.csv
+  activations_dir: activations/gemma4_e2b_arithmetic_update
+  probes_csv: results/tables/gemma4_e2b_arithmetic_update_probes.csv
+  patching_csv: results/tables/gemma4_e2b_arithmetic_update_control_patching.csv
+  report_md: results/gemma4_e2b_arithmetic_update_control_report.md
