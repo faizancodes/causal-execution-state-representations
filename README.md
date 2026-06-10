@@ -31,15 +31,18 @@ The causally load-bearing path runs from the **raw operand tokens** to a **late 
 
 The finding replicates across architectures, labs, and sizes:
 
-| Model | Params | Type | Line-1 rescue | Line-2 rescue (state use) |
-|---|---|---|---:|---:|
-| Qwen3-4B | 4B | dense | 1.01 | 0.05 |
-| Qwen3-8B | 8B | dense | 1.00 | 0.01 |
-| Qwen3-14B | 15B | dense | 1.00 | 0.04 |
-| phi-4 | 14B | dense (Microsoft) | 1.00 | 0.05 |
-| Qwen3-Coder-30B-A3B | 30B | MoE | 1.00 | 0.12 |
+| Model | Params | Type | State readable (probe) | Line-1 rescue | Line-2 rescue (state use) |
+|---|---|---|---:|---:|---:|
+| Qwen3-4B | 4B | dense | 0.70 | 1.01 | 0.05 |
+| Qwen3-8B | 8B | dense | 0.77 | 1.00 | 0.01 |
+| Qwen3-14B | 15B | dense | 0.81 | 1.00 | 0.04 |
+| phi-4 | 14B | dense (Microsoft) | 0.80 | 1.00 | 0.05 |
+| Qwen3-Coder-30B-A3B | 30B | MoE | 0.85 | 1.00 | 0.12 |
+| Qwen3-32B | 33B | dense | 0.85 | 1.00 | 0.11 |
 
-The "state use" line is flat at ~zero across an 8× parameter range: the bypass is not a capacity artifact. The networks also show the same relative-depth **handoff geometry**: program-token causal influence dies at ~60% depth, answer-position computation begins at ~80%.
+![Scaling figure](results/figures/scaling_rescue_vs_size.png)
+
+Across an 8× parameter range, state *readability* rises steadily (0.70 → 0.85) while state *use* stays flat near zero: the gap between decodable and causal **widens** with scale rather than closing. The dense-vs-MoE matched pair (Qwen3-32B vs Qwen3-Coder-30B-A3B, same lab and generation) shows architecture makes no difference (0.11 vs 0.12). The networks also share the same relative-depth **handoff geometry**: program-token causal influence dies at ~60% depth, answer-position computation begins at ~80%.
 
 A behavior ladder brackets the capability cliff: one update step → 97%, two pure additions → 85%, two steps with mod-10 and multiplication → 29% (answer-letter collapse). Single-forward-pass execution has a small, sharp budget.
 
@@ -108,7 +111,7 @@ cd execution-state-video && npm install && npx remotion render MechViz out/mech-
 
 ## Status
 
-Active. The Qwen3-32B rung of the scaling ladder is in flight; deferred follow-ups (direct-integer answer format, quantization-robustness chapter) are documented in `results/deferred_roadmap.md` with rationale and cost estimates.
+The scaling ladder is complete (six models, mechanistic phase on every gate-passer). Deferred follow-ups (direct-integer answer format, quantization-robustness chapter) are documented in `results/deferred_roadmap.md` with rationale and cost estimates.
 
 ## License
 
